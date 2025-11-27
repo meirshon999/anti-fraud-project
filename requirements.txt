@@ -1,0 +1,9 @@
+pandas
+numpy
+catboost
+scikit-learn
+imbalanced-learn
+openpyxl
+shap
+matplotlib
+seaborn
